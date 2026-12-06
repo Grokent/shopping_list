@@ -113,4 +113,4 @@ Solar Expanse and all related content are © SpaceOps. This is an unofficial,
 fan-made mod with no affiliation with or endorsement from SpaceOps. All rights
 to the game and its assets remain with them.
 
-Repository: <https://github.com/Grokent/shopping_list>
+Repository: <https://github.com/Grokent/solar_expanse_shopping_list>

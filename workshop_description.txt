@@ -17,4 +17,4 @@ The panel background is deliberately translucent so it blends into the game's ex
 
 Requires BepInEx 5. Built and tested against Solar Expanse 0.26.12.2.15.
 
-Source: https://github.com/Grokent/shopping_list
+Source: https://github.com/Grokent/solar_expanse_shopping_list
