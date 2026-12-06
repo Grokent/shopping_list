@@ -83,13 +83,19 @@ Requires the .NET SDK and a Solar Expanse install containing BepInEx 5 and
 
 ## Steam Workshop
 
+Workshop page: <https://steamcommunity.com/sharedfiles/filedetails/?id=3852044236>
+
 Upload from the in-game console on the title/main-menu screen:
 
 ```
 SendToWorkshop jason.solarexpanse.shoppinglist "BepInEx"
 ```
 
-For later updates, pass the Workshop ID as the third argument.
+For later updates, pass the Workshop ID as the third argument:
+
+```
+SendToWorkshop jason.solarexpanse.shoppinglist "BepInEx" 3852044236
+```
 
 > **The open console swallows every mouse click.** Close it with the **X in
 > its upper-left corner** before clicking the uploader’s OK button.
