@@ -1,0 +1,20 @@
+[h1]Shopping List[/h1]
+
+A running resource shopping list for Solar Expanse. Ctrl+click build items to add their costs to a compact panel between the notifications and the speed menu, then Ctrl+right-click to remove one contribution or hit CLEAR to empty it.
+
+[h2]How it works[/h2]
+
+[list]
+[*] Ctrl+Left click a facility row in the Choose Facility window, or a spacecraft / launch-vehicle row in the Spacecraft Construction window, to add its resource costs.
+[*] Ctrl+Right click the same item to remove one of its contributions.
+[*] The panel shows the resource icon and the aggregated amount for each resource, so multiple queued items share one list.
+[*] CLEAR empties the list. The panel disappears completely when empty.
+[/list]
+
+Currently supports the Choose Facility and Spacecraft Construction item rows. Market offers, research and factory production recipes are not included yet.
+
+The panel background is deliberately translucent so it blends into the game's existing top-bar gradient. Use [b]PanelOpacity[/b] in the config to make it more or less visible.
+
+Requires BepInEx 5. Built and tested against Solar Expanse 0.26.12.2.15.
+
+Source: https://github.com/Grokent/shopping_list
