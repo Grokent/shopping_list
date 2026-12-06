@@ -1,6 +1,6 @@
 [h1]Shopping List[/h1]
 
-A running resource shopping list for Solar Expanse. Ctrl+click build items to add their costs to a compact panel between the notifications and the speed menu, then Ctrl+right-click to remove one contribution or hit CLEAR to empty it.
+A running resource shopping list for Solar Expanse. Ctrl+click items to add their costs to a compact panel between the notifications and the speed menu, then Ctrl+right-click to remove one contribution or hit CLEAR to empty it.
 
 [h2]How it works[/h2]
 
